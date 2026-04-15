@@ -1,0 +1,35 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #0d0d0d;
+  color: white;
+}
+
+header {
+  text-align: center;
+  padding: 50px;
+  background: linear-gradient(45deg, purple, violet);
+}
+
+h1 {
+  font-size: 40px;
+}
+
+section {
+  padding: 20px;
+}
+
+.bar {
+  margin: 15px 0;
+}
+
+.progress {
+  height: 10px;
+  background: violet;
+  width: 0;
+  transition: 1s;
+}
+
+.html { width: 90%; }
+.css { width: 80%; }
+.js { width: 70%; }
